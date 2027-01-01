@@ -2,7 +2,11 @@
 
 Replaces English audio with Japanese audio in the USA PS2 release. Includes English subtitles on cutscenes.
 
-If this helped you, consider [buying me a coffee](https://ko-fi.com/soyjack)
+<p align="center">
+  <a href="https://ko-fi.com/soyjack"><img src=".github/buttons/kofi.svg" height="42" alt="Support on Ko-fi"></a>
+  &nbsp;
+  <a href="https://buymeacoffee.com/soyjack"><img src=".github/buttons/coffee.svg" height="42" alt="Buy Me a Coffee"></a>
+</p>
 
 ## What's Changed
 
@@ -95,7 +99,7 @@ Subtitle dialogue uses **Serifa Std** and title cards use **Geometric Slabserif 
 
 ## Credits
 
-- **soyjxck** — Reverse engineering, patch development, tools — [ko-fi](https://ko-fi.com/soyjack)
+- **soyjxck** — Reverse engineering, patch development, tools
 - **GXZ95** — Hand-translated and timed English subtitles
 - **Claude** (Anthropic) — Assisted with reverse engineering and development
 

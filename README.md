@@ -14,6 +14,8 @@
 Replaces English audio with Japanese audio in the USA PS2 release. Includes English subtitles on cutscenes.
 
 <p align="center">
+  <a href="https://github.com/soyjxck/fma-broken-angel-undub/releases/latest"><img src=".github/buttons/download.svg" height="42" alt="Download patch"></a>
+  &nbsp;
   <a href="https://ko-fi.com/soyjack"><img src=".github/buttons/kofi.svg" height="42" alt="Support on Ko-fi"></a>
   &nbsp;
   <a href="https://buymeacoffee.com/soyjack"><img src=".github/buttons/coffee.svg" height="42" alt="Buy Me a Coffee"></a>

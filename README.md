@@ -1,4 +1,15 @@
-# Fullmetal Alchemist and the Broken Angel — Undub Patch
+<p align="center"><img src=".github/project-header.svg" width="100%" alt="Fullmetal Alchemist and the Broken Angel — Undub Patch"></p>
+
+<div align="center">
+
+[![Latest version](https://img.shields.io/github/v/release/soyjxck/fma-broken-angel-undub?include_prereleases&sort=date&label=version&color=3875bf&labelColor=282C34)](https://github.com/soyjxck/fma-broken-angel-undub/releases)
+[![Total release asset downloads](https://img.shields.io/github/downloads/soyjxck/fma-broken-angel-undub/total?label=downloads&color=2278c4&labelColor=282C34)](https://github.com/soyjxck/fma-broken-angel-undub/releases)
+[![GitHub stars](https://img.shields.io/github/stars/soyjxck/fma-broken-angel-undub?style=flat&label=stars&color=e7ac3b&labelColor=282C34)](https://github.com/soyjxck/fma-broken-angel-undub/stargazers)
+[![Open issues](https://img.shields.io/github/issues/soyjxck/fma-broken-angel-undub?label=issues&color=8658bb&labelColor=282C34)](https://github.com/soyjxck/fma-broken-angel-undub/issues)
+[![license MIT](https://img.shields.io/badge/license-MIT-298168?labelColor=282C34)](#license)
+![PS2 USA](https://img.shields.io/badge/PS2-USA-245497?labelColor=282C34)
+
+</div>
 
 Replaces English audio with Japanese audio in the USA PS2 release. Includes English subtitles on cutscenes.
 
